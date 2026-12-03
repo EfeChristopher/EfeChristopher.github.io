@@ -86,11 +86,11 @@ body {
   z-index: 9;
   max-width: 960px;
   margin: 12px auto 0;
-  padding: 0 16px;
+  padding: 0;
 }
 nav {
   background: var(--bg-card);
-  border: 1px solid var(--border-card);
+  border: none;
   border-radius: 14px;
   padding: 12px 24px;
   box-shadow: var(--shadow-nav);
@@ -206,7 +206,7 @@ nav .nav-inner {
 }
 
 /* --- SECTIONS --- */
-section { padding: 72px 0; border-top: 1px solid var(--border); }
+section { padding: 72px 0; }
 .section-header {
   display: flex;
   align-items: baseline;
@@ -538,7 +538,6 @@ section { padding: 72px 0; border-top: 1px solid var(--border); }
 /* --- FOOTER --- */
 footer {
   padding: 36px 0;
-  border-top: 1px solid var(--border);
   display: flex;
   justify-content: space-between;
   align-items: center;
